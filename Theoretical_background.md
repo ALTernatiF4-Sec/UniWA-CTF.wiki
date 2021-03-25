@@ -3,12 +3,12 @@
 
 ### You can follow the links below to download the PDFs: 
 
-## **[Cryptography](https://github.com/ALTernatiF4-Sec/UniWA-CTF/blob/master/theory/cryptoTheory.pdf)**
+## **[Cryptography](https://github.com/ALTernatiF4-Sec/UniWA-CTF/blob/master/files/game_materials/Cryptography/cryptoTheory.pdf)**
 
-## **[Web](https://github.com/ALTernatiF4-Sec/UniWA-CTF/blob/master/theory/webTheory.pdf)**
+## **[Web](https://github.com/ALTernatiF4-Sec/UniWA-CTF/blob/master/files/game_materials/Web/webTheory.pdf)**
 
-## **[Reverse Engineering](https://github.com/ALTernatiF4-Sec/UniWA-CTF/blob/master/theory/reversingTheory.pdf)**
+## **[Reverse Engineering](https://github.com/ALTernatiF4-Sec/UniWA-CTF/blob/master/files/game_materials/Reverse_Engineering/reversingTheory.pdf)**
 
-## **[Forensics](https://github.com/ALTernatiF4-Sec/UniWA-CTF/blob/master/theory/forensicsTheory.pdf)**
+## **[Forensics](https://github.com/ALTernatiF4-Sec/UniWA-CTF/blob/master/files/game_materials/Forensics/forensicsTheory.pdf)**
 
-## **[Miscellaneous](https://github.com/ALTernatiF4-Sec/UniWA-CTF/blob/master/theory/miscTheory.pdf)**
+## **[Miscellaneous](https://github.com/ALTernatiF4-Sec/UniWA-CTF/blob/master/files/game_materials/Miscellaneous/miscTheory.pdf)**
