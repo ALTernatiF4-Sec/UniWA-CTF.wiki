@@ -49,5 +49,3 @@
 **Image 8. Finish window.**
 
 ### The installation of the VirtualBox hypervisor is successfully complete. Click to the "Finish" button and you are ready to launch the program. 
-
-# Installing VirtualBox on GNU/Linux systems
